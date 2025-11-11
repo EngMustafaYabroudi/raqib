@@ -1,0 +1,28 @@
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+
+# Ignore environment folders
+ai_saas_env/
+venv/
+.env/
+
+# Ignore model files (weights)
+*.pt
+*.pth
+
+# Ignore dataset zips or large files
+*.zip
+*.tar
+*.gz
+
+# Ignore log files
+*.log
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE settings
+.vscode/
+.idea/
